@@ -27,20 +27,6 @@
 
 ---
 
-### 🤖 AI Tools
-
-- **[Claude AI](Claude-AI-Instructions)**
-  - Dotfiles Management
-  - Bash Standards
-  - Workflow
-
-- **[Gemini AI](Gemini-AI-Instructions)**
-  - Model Capabilities
-  - Analysis Framework
-  - Performance
-
----
-
 ### 📖 Resources
 
 - [GitHub Repo](https://github.com/Ven0m0/android)
