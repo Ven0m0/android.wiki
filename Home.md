@@ -11,9 +11,6 @@ Welcome to the Android Development & Tools wiki! This repository contains curate
 ### 📱 Device Guides
 - **[Nothing Phone Mods](Nothing-Phone)** - Custom ROMs, kernels, firmware, and banking-fix links for the Nothing Phone 2
 
-### 🌐 Browser Development
-- **[Chromium Browser](Chromium-Browser)** - Custom Chromium builds and patches for Android
-
 ## 🚀 Quick Start
 
 ### Prerequisites

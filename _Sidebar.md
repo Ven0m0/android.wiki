@@ -27,15 +27,6 @@
 
 ---
 
-### 🌐 Development
-
-- **[Chromium Browser](Chromium-Browser)**
-  - Build Setup
-  - Custom Patches
-  - Performance
-
----
-
 ### 📖 Resources
 
 - [GitHub Repo](https://github.com/Ven0m0/android)

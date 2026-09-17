@@ -76,4 +76,3 @@ If a Magisk module causes a bootloop, you can recover without a full reflash:
 
 - [← Back to Home](Home)
 - [← ADB Commands](ADB-Commands)
-- [Chromium Browser →](Chromium-Browser)
