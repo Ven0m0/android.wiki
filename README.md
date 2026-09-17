@@ -9,9 +9,8 @@ wiki/
 ├── Home.md                          # Main landing page
 ├── Android-Apps.md                  # Revanced & Shizuku apps
 ├── ADB-Commands.md                  # ADB configurations & commands
+├── Nothing-Phone.md                 # Nothing Phone 2 ROM/kernel/banking fixes
 ├── Chromium-Browser.md              # Browser development guide
-├── Claude-AI-Instructions.md        # Claude AI configuration
-├── Gemini-AI-Instructions.md        # Gemini AI configuration
 ├── _Sidebar.md                      # Navigation sidebar
 ├── _Footer.md                       # Footer for all pages
 └── README.md                        # This file
@@ -130,11 +129,11 @@ NOT:
 
 ## 📊 Wiki Statistics
 
-- **Total Pages**: 7 (5 content + 2 navigation)
+- **Total Pages**: 6 (4 content + 2 navigation)
 - **Categories**:
   - Android Tools: 2 pages
+  - Device Guides: 1 page
   - Development: 1 page
-  - AI Instructions: 2 pages
 - **Internal Links**: 20+
 - **External References**: 100+
 

@@ -18,6 +18,15 @@
 
 ---
 
+### 📱 Device Guides
+
+- **[Nothing Phone Mods](Nothing-Phone)**
+  - Custom ROM & Kernel
+  - Bank App Fixes
+  - Flashing & Firmware
+
+---
+
 ### 🌐 Development
 
 - **[Chromium Browser](Chromium-Browser)**

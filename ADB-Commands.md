@@ -295,4 +295,4 @@ adb root
 
 - [← Back to Home](Home)
 - [← Android Apps](Android-Apps)
-- [Chromium Browser →](Chromium-Browser)
+- [Nothing Phone Mods →](Nothing-Phone)
